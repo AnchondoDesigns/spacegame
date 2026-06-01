@@ -1,0 +1,291 @@
+{
+  "categories": [
+    {
+      "slug": "sop-manual",
+      "name": "SOP Manual",
+      "description": "Standard operating procedures covering day-to-day cultivation tasks, from propagation through harvest, sanitation, and compliant waste handling.",
+      "icon": "book-open",
+      "color": "#2563eb"
+    },
+    {
+      "slug": "dutchie",
+      "name": "Dutchie POS & Seed-to-Sale",
+      "description": "Using Dutchie point-of-sale and seed-to-sale tools to track plants, reconcile inventory, record movements, and stay aligned with state tracking systems like METRC.",
+      "icon": "monitor",
+      "color": "#7c3aed"
+    },
+    {
+      "slug": "audit-compliance",
+      "name": "Audit & Compliance",
+      "description": "Recordkeeping, chain of custody, labeling, visitor control, and how to conduct yourself during a state inspection or audit.",
+      "icon": "shield-check",
+      "color": "#059669"
+    },
+    {
+      "slug": "cultivation",
+      "name": "Cultivation Best Practices",
+      "description": "Environmental control, lighting, drying and curing, and responsible genetics handling for consistent, high-quality crops.",
+      "icon": "sprout",
+      "color": "#16a34a"
+    },
+    {
+      "slug": "safety",
+      "name": "Health & Safety",
+      "description": "Personal protective equipment, chemical and SDS handling, electrical and CO2 safety, and emergency response procedures.",
+      "icon": "hard-hat",
+      "color": "#ea580c"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Cloning & Propagation SOP",
+      "category_slug": "sop-manual",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 18,
+      "summary": "Step-by-step standard operating procedure for taking healthy cuttings, rooting clones, and tagging propagation batches for traceability.",
+      "body_markdown": "# Cloning & Propagation SOP\n\nConsistent, disease-free clones are the foundation of every successful crop. This SOP describes how to take cuttings, root them, and document each batch so it remains traceable from day one.\n\n## Purpose & Scope\n\nThis procedure applies to all propagation staff taking cuttings from designated mother plants. The goal is healthy, uniform clones with documented lineage and minimal pest or pathogen risk.\n\n## Materials\n\n- Sanitized scalpel or pruning shears (70% isopropyl between cuts)\n- Rooting medium (rockwool, peat plugs, or aeroponic cloner)\n- Rooting hormone (gel or powder)\n- Labeled domes/trays and plant tags\n- Disposable gloves\n\n## Procedure\n\n1. **Select the mother plant.** Use only vigorous, pest-free mothers that have been topped and are in a vegetative state. Confirm the mother's strain and source in the tracking system.\n2. **Sanitize.** Wipe down the work surface and tools. Put on fresh gloves. Re-sanitize the blade between each mother plant to prevent cross-contamination.\n3. **Take the cutting.** Select a healthy lower branch with at least two nodes. Cut at a 45-degree angle just below a node. Aim for a 4-6 inch cutting.\n4. **Prep the cutting.** Remove lower leaves, leaving 2-3 upper leaves. Trim large fan leaves by about one-third to reduce transpiration stress.\n5. **Apply hormone.** Dip the cut end in rooting hormone and immediately insert into pre-moistened medium.\n6. **Set the environment.** Place under a humidity dome. Target 70-80% relative humidity and 72-78F. Use low-intensity light (fluorescent or low-DLI LED).\n7. **Tag the batch.** Assign a batch ID and plant tags per state requirements. Record strain, mother source, date, and quantity in the seed-to-sale system before leaving the propagation room.\n\n## Daily Monitoring\n\n- Check humidity and temperature twice daily.\n- Gradually vent the dome after roots appear (typically 7-14 days).\n- Remove any wilted, moldy, or diseased cuttings immediately and log the disposal.\n\n## Key Takeaways\n\n- Sanitation between cuts is the single biggest factor in clone success.\n- Every batch must be tagged and entered into tracking the same day it is created.\n- Never propagate from a plant showing pest, mold, or virus symptoms.\n\n*Regulatory note: tagging and immature-plant batch limits vary by state. Always follow your jurisdiction's current rules.*",
+      "tags": ["propagation", "clones", "sop", "traceability"]
+    },
+    {
+      "title": "Nutrient Mixing & Feeding SOP",
+      "category_slug": "sop-manual",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 16,
+      "summary": "How to safely mix nutrient solutions, verify EC and pH, and feed plants consistently while logging every batch.",
+      "body_markdown": "# Nutrient Mixing & Feeding SOP\n\nAccurate, repeatable feeding keeps the crop healthy and prevents costly nutrient lockout or burn. This SOP standardizes how solutions are mixed, tested, and recorded.\n\n## Purpose & Scope\n\nApplies to all staff preparing and applying nutrient solutions in veg and flower rooms.\n\n## Equipment\n\n- Calibrated EC/PPM meter and pH meter\n- pH up/down solutions\n- Clean mixing reservoir and stir/recirculation pump\n- Measuring containers and PPE (gloves, eye protection)\n\n## Procedure\n\n1. **Start with clean water.** Fill the reservoir with the target volume of filtered or RO water. Record the source water EC and pH.\n2. **Add nutrients in order.** Follow the manufacturer feed chart and add each component separately, allowing the solution to mix between additions. Adding concentrates together can cause precipitation (\"lockout\").\n3. **Check EC/PPM.** Measure against the recipe target for the current growth stage. Adjust with water or nutrients as needed.\n4. **Adjust pH last.** Target 5.8-6.2 for most hydroponic/coco systems and 6.2-6.8 for soil. Add pH adjuster slowly and re-measure.\n5. **Feed.** Apply per the room schedule. For drain-to-waste, aim for 10-20% runoff and check runoff EC/pH to monitor root-zone health.\n6. **Log the batch.** Record date, recipe, final EC, final pH, volume, and which rooms/tables received the solution.\n\n## Calibration & Maintenance\n\n- Calibrate meters at least weekly with fresh standard solutions.\n- Store pH probes in storage solution, never dry water.\n- Rinse the reservoir between recipe changes to avoid residue buildup.\n\n## Key Takeaways\n\n- Add concentrates one at a time; never combine them undiluted.\n- pH is adjusted only after EC is correct.\n- Every mix gets logged so problems can be traced back to a specific batch.\n\n*Note: nutrient products and feed schedules vary by cultivar and system. Follow your facility's approved recipe sheet.*",
+      "tags": ["nutrients", "feeding", "ec", "ph", "sop"]
+    },
+    {
+      "title": "Integrated Pest Management (IPM) SOP",
+      "category_slug": "sop-manual",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 20,
+      "summary": "A prevention-first IPM program: scouting, thresholds, biological controls, and compliant pesticide use with full documentation.",
+      "body_markdown": "# Integrated Pest Management (IPM) SOP\n\nIPM protects the crop while keeping inputs compliant and minimal. The strategy is prevention first, monitoring always, and intervention only when thresholds are crossed.\n\n## Purpose & Scope\n\nApplies to all cultivation staff. IPM is a shared responsibility every person in the facility supports.\n\n## The IPM Hierarchy\n\n1. **Cultural controls** - Sanitation, airflow, proper spacing, and removing plant debris remove the conditions pests need.\n2. **Physical controls** - Sticky cards, screens, and exclusion (foot baths, dedicated PPE) keep pests out.\n3. **Biological controls** - Beneficial insects (predatory mites, etc.) suppress populations naturally.\n4. **Chemical controls** - Only state-approved products, applied per label, as a last resort.\n\n## Scouting Procedure\n\n1. Inspect plants on a fixed schedule (at least twice weekly). Check undersides of leaves and new growth.\n2. Place and date yellow/blue sticky cards throughout each room; count and log captures.\n3. Identify the pest before acting. Record location, pest, and severity.\n4. Compare against action thresholds. Treat only when the threshold is exceeded.\n\n## Treatment & Documentation\n\n- Use only pesticides approved for cannabis in your state and listed on your facility's approved-products list.\n- Read and follow the full product label, including PPE, re-entry intervals (REI), and pre-harvest intervals (PHI).\n- Log every application: product, EPA reg number, rate, area treated, date/time, applicator, and REI.\n- Post re-entry signage and respect the REI before anyone returns to the treated area.\n\n## Key Takeaways\n\n- Prevention and scouting prevent most outbreaks before they start.\n- Never apply a product not on the approved list, and always follow the label.\n- Pesticide application records are commonly reviewed during audits; document every spray.\n\n*Note: approved-pesticide lists and application rules differ by state. Confirm current requirements before any treatment.*",
+      "tags": ["ipm", "pest-management", "scouting", "pesticides", "sop"]
+    },
+    {
+      "title": "Harvest & Drying SOP",
+      "category_slug": "sop-manual",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 17,
+      "summary": "Procedures for harvesting plants, recording wet weights, and managing the dry room environment for quality and compliance.",
+      "body_markdown": "# Harvest & Drying SOP\n\nA clean, documented harvest protects both product quality and inventory accuracy. This SOP covers cutting down, weighing, and the controlled dry.\n\n## Purpose & Scope\n\nApplies to harvest crews and dry-room staff.\n\n## Pre-Harvest Checklist\n\n- Confirm the harvest batch ID and plant tags in the tracking system.\n- Stage sanitized totes, trays, and a calibrated scale.\n- Confirm the dry room is clean and within target environment.\n\n## Harvest Procedure\n\n1. **Verify plant tags.** Match each plant to its tag before cutting. Do not commingle plants from different batches.\n2. **Cut down.** Remove plants and either whole-hang or break into manageable sections per facility method.\n3. **Record wet weight.** Weigh harvested material on a calibrated, state-recognized scale and record the wet weight against the batch in the seed-to-sale system the same day.\n4. **Move to dry room.** Transport material in labeled containers; keep batch separation intact.\n\n## Dry Room Environment\n\n- Target roughly 60F and 60% relative humidity (the classic \"60/60\" starting point), adjusted to your facility's process.\n- Maintain gentle, indirect airflow no air blowing directly on flower.\n- Keep the room dark to preserve terpenes and cannabinoids.\n- Dry typically takes 7-14 days; stems should snap rather than bend when ready.\n\n## Documentation\n\n- Log wet weight at harvest and dry weight at the end of drying.\n- Note environmental readings daily.\n- Reconcile any material removed for testing or destroyed against the batch.\n\n## Key Takeaways\n\n- Keep batches separated at every step to preserve traceability.\n- Record wet weight on a compliant scale the day of harvest.\n- Slow, dark, well-ventilated drying protects quality.\n\n*Note: scale certification and weight-reporting timelines vary by state.*",
+      "tags": ["harvest", "drying", "wet-weight", "sop"]
+    },
+    {
+      "title": "Trimming & Post-Harvest Handling SOP",
+      "category_slug": "sop-manual",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 14,
+      "summary": "Standardized trimming workflow, station sanitation, and accurate tracking of trim, waste, and finished flower weights.",
+      "body_markdown": "# Trimming & Post-Harvest Handling SOP\n\nTrimming turns dried material into finished, saleable flower. Consistency and cleanliness here directly affect quality grades and inventory accuracy.\n\n## Purpose & Scope\n\nApplies to all trim-room staff, whether hand-trimming or machine-trimming.\n\n## Station Setup\n\n- Sanitize scissors, trays, and surfaces before each shift.\n- Wear hairnets, clean gloves, and station-dedicated aprons.\n- Label collection bins clearly: finished flower, trim/shake, and waste.\n\n## Procedure\n\n1. **Confirm the batch.** Pull only one batch to a station at a time to prevent commingling.\n2. **Trim.** Remove fan and sugar leaves to the facility's spec. Keep finished flower handling gentle to preserve trichomes.\n3. **Separate streams.** Place finished flower, usable trim, and non-usable waste into their labeled bins.\n4. **Weigh and record.** Record finished flower weight, trim weight, and waste weight against the batch. Totals should reconcile against the batch's dry weight, accounting for documented waste.\n5. **Clean down.** Sanitize the station and tools between batches.\n\n## Quality Notes\n\n- Keep blades clean; resin buildup tears flower and reduces grade.\n- Handle by the stem, not the bud, to protect trichomes.\n- Cull moldy or damaged material immediately and log it as waste.\n\n## Key Takeaways\n\n- One batch per station at a time avoids commingling and inventory errors.\n- Finished flower, trim, and waste are weighed and tracked separately.\n- Weights should reconcile to the batch's dry weight.",
+      "tags": ["trimming", "post-harvest", "reconciliation", "sop"]
+    },
+    {
+      "title": "Sanitation & Facility Hygiene SOP",
+      "category_slug": "sop-manual",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 13,
+      "summary": "Cleaning schedules, approved sanitizers, and hygiene practices that prevent contamination across grow rooms and shared areas.",
+      "body_markdown": "# Sanitation & Facility Hygiene SOP\n\nSanitation is the backbone of pest prevention, product safety, and audit readiness. A clean facility is also a compliant facility.\n\n## Purpose & Scope\n\nApplies to all staff. Everyone is responsible for keeping work areas clean.\n\n## Personal Hygiene\n\n- Wash hands on entry, after breaks, and between tasks.\n- Wear clean, room-appropriate clothing, hairnets, and gloves.\n- No eating, drinking, or smoking in cultivation or processing areas.\n\n## Cleaning Schedule\n\n- **Daily:** Wipe surfaces and tools, sweep floors, empty waste bins, refill foot baths.\n- **Weekly:** Deep-clean drains, sanitize totes/trays, wipe down equipment.\n- **Between cycles:** Full room turnover - remove all plant debris, scrub surfaces, sanitize, and let the room dry before re-stocking.\n\n## Approved Sanitizers\n\n- Use only facility-approved cleaning and sanitizing agents and follow the label dilution and contact time.\n- Keep an SDS on file for every chemical used.\n- Never mix cleaning chemicals (for example, bleach and ammonia create toxic gas).\n\n## Cross-Contamination Controls\n\n- Use color-coded or room-dedicated tools where possible.\n- Move through the facility clean-to-dirty (veg before flower, healthy before quarantine).\n- Maintain and date foot baths at room entries.\n\n## Key Takeaways\n\n- A documented cleaning schedule prevents most pest and mold problems.\n- Only approved sanitizers, used per label, with SDS on file.\n- Clean-to-dirty workflow stops contamination from spreading.",
+      "tags": ["sanitation", "hygiene", "cleaning", "sop"]
+    },
+    {
+      "title": "Waste Disposal & Destruction Log SOP",
+      "category_slug": "sop-manual",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 15,
+      "summary": "How to render cannabis waste unusable, document destruction, and maintain a compliant, auditable waste log.",
+      "body_markdown": "# Waste Disposal & Destruction Log SOP\n\nCannabis waste is one of the most heavily scrutinized areas in any audit. This SOP standardizes how waste is rendered unusable and documented.\n\n## Purpose & Scope\n\nApplies to anyone generating or disposing of cannabis plant material or product waste.\n\n## What Counts as Waste\n\n- Culled plants, leaves, stems, and root balls\n- Failed or expired product\n- Material removed during trimming that is not usable\n\n## Rendering Waste Unusable\n\nMost jurisdictions require cannabis waste be made \"unusable\" before disposal, typically by mixing it with a non-consumable material (such as soil, sand, or other approved filler) so the resulting mixture is at least 50% non-cannabis. Confirm your state's exact ratio and approved mixing materials.\n\n## Procedure\n\n1. **Weigh the waste.** Record the weight against the source batch before disposal.\n2. **Render unusable.** Grind/mix with approved material to the required ratio.\n3. **Witness (if required).** Some states require a second employee or video to witness destruction.\n4. **Log it.** Record date/time, weight, source batch, method, materials used, employees present, and final disposition.\n5. **Update tracking.** Record the destruction in the seed-to-sale system so inventory reconciles.\n6. **Quarantine when needed.** Some states require waste be held for a set period (e.g., 72 hours) before final disposal confirm local rules.\n\n## Key Takeaways\n\n- Waste must be rendered unusable before it leaves the facility.\n- Every disposal is weighed, witnessed if required, and logged.\n- Tracking-system entries must reconcile with the physical waste removed.\n\n*Note: required ratios, hold periods, and witnessing rules vary significantly by state. Follow your jurisdiction's regulations exactly.*",
+      "tags": ["waste", "destruction-log", "compliance", "sop"]
+    },
+    {
+      "title": "Batch Tagging & Plant Identification SOP",
+      "category_slug": "sop-manual",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 12,
+      "summary": "How to assign, attach, and maintain plant and package tags so every plant is traceable from clone to sale.",
+      "body_markdown": "# Batch Tagging & Plant Identification SOP\n\nTraceability is the core promise of a regulated market. Every plant and package must carry an accurate, scannable tag tied to the tracking system.\n\n## Purpose & Scope\n\nApplies to all staff who create, move, or process plants and packages.\n\n## Tag Types\n\n- **Immature/plant batch tags** identify a group of clones or seedlings.\n- **Plant tags** identify individual plants once they reach the regulated size/stage.\n- **Package tags** identify harvested lots, products, and waste.\n\n## Procedure\n\n1. **Generate the tag** in the seed-to-sale system before applying it; never use a tag that is not recorded.\n2. **Attach securely.** Affix plant tags so they stay readable and don't fall off (commonly looped on a lower branch or stake).\n3. **Match the strain and source.** Confirm strain, source, and batch match the system entry.\n4. **Move with the plant.** When plants change rooms or phases, record the movement so the tag's location is always current.\n5. **Replace damaged tags.** If a tag is lost or unreadable, follow your facility's replacement procedure and document the change.\n\n## Common Mistakes\n\n- Tagging a plant without first recording it in the system.\n- Letting tags fall off or become illegible.\n- Commingling batches so a single tag no longer represents one lineage.\n\n## Key Takeaways\n\n- A tag only counts when it exists in the tracking system and is physically attached.\n- Tags follow the plant through every room and phase change.\n- Damaged or lost tags must be replaced and documented promptly.\n\n*Note: tagging triggers (plant size/stage) and tag formats vary by state tracking system.*",
+      "tags": ["tagging", "traceability", "plant-id", "sop"]
+    },
+    {
+      "title": "Understanding Seed-to-Sale Tracking & METRC Integration",
+      "category_slug": "dutchie",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 14,
+      "summary": "Core concepts of seed-to-sale tracking and how a POS/cultivation platform like Dutchie syncs with state systems such as METRC.",
+      "body_markdown": "# Understanding Seed-to-Sale Tracking & METRC Integration\n\nSeed-to-sale tracking follows cannabis from an immature plant all the way to the final sale or destruction. Understanding how your software talks to the state system is essential to staying compliant.\n\n## What \"Seed-to-Sale\" Means\n\nEvery regulated unit of cannabis - a plant, a harvest lot, a package - carries a unique ID. As it moves, is processed, transferred, or destroyed, the system records each event. This creates an unbroken chain that regulators can audit at any time.\n\n## The Role of the State Tracking System\n\nMany states use a centralized track-and-trace system (METRC is the most common). The state system is the official system of record. Your operational software (such as Dutchie) is where staff do daily work, and it syncs that activity up to the state system.\n\n## How Integration Works (Conceptually)\n\n1. **Tags originate from the state.** RFID/plant and package tags are issued by the state system.\n2. **Daily work happens in the platform.** Staff record clone creation, movements, harvests, and packaging in Dutchie's cultivation tools.\n3. **Data syncs to the state.** The integration pushes those events to METRC so both systems agree.\n4. **Reconciliation matters.** If the platform and the state system disagree, that discrepancy is a compliance risk and must be resolved.\n\n## Why This Matters for Staff\n\n- An entry made incorrectly in the platform can create a mismatch with the state.\n- Timeliness counts - many events must be recorded within a defined window.\n- Accurate data entry is a compliance task, not just bookkeeping.\n\n## Key Takeaways\n\n- The state system (often METRC) is the official record; your platform syncs to it.\n- Every plant and package has a unique tracked ID.\n- Accurate, timely data entry keeps both systems reconciled and audit-ready.\n\n*Note: which state system applies and the reporting deadlines depend on your jurisdiction.*",
+      "tags": ["seed-to-sale", "metrc", "dutchie", "integration"]
+    },
+    {
+      "title": "Dutchie Help Center & Knowledge Base",
+      "category_slug": "dutchie",
+      "type": "link",
+      "url": "https://support.dutchie.com/",
+      "estimated_minutes": 10,
+      "summary": "The official Dutchie support site with how-to articles for POS, inventory, and back-of-house workflows.",
+      "body_markdown": "# Dutchie Help Center\n\nThe Dutchie support site is the authoritative source for step-by-step product help. Use it whenever a workflow in the platform is unclear or a feature has changed.\n\n## What to Focus On\n\n- **Search before asking.** Most common questions (logging in, inventory adjustments, printing labels) have existing articles.\n- **Inventory and back-of-house topics** are the most relevant to cultivation staff who reconcile counts and record movements.\n- **Compliance/integration articles** explain how Dutchie communicates with state tracking systems.\n\n## How to Use It\n\n1. Identify the exact task you are trying to complete.\n2. Search for that task by name.\n3. Follow the documented steps and confirm the result in the platform.\n4. If the help center and your facility SOP differ, follow your facility SOP and flag the difference to a supervisor.\n\nIf you reach this page and the content has moved, navigate from the main Dutchie site to its current support/help section.",
+      "tags": ["dutchie", "support", "reference"]
+    },
+    {
+      "title": "Inventory Reconciliation Fundamentals",
+      "category_slug": "dutchie",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 16,
+      "summary": "Why physical counts must match system counts, how to perform a reconciliation, and how to handle and document discrepancies.",
+      "body_markdown": "# Inventory Reconciliation Fundamentals\n\nReconciliation is the routine of confirming that what is physically on hand matches what the system says. In regulated cannabis, an unexplained discrepancy is a serious compliance issue.\n\n## Why It Matters\n\nThe state tracking system expects your physical inventory to match your reported inventory. Differences can signal data-entry errors, mislabeled product, theft, or unrecorded waste - all of which regulators take seriously.\n\n## How to Reconcile\n\n1. **Pick the scope.** A package, a room, or the whole facility, on a defined schedule.\n2. **Pull the system count.** Generate the current on-hand report from the platform.\n3. **Count physically.** Weigh or count the actual product on a calibrated, compliant scale.\n4. **Compare.** Note any variance between physical and system counts.\n5. **Investigate variances.** Look for unrecorded waste, mis-keyed weights, untagged movements, or moisture-loss differences.\n6. **Correct and document.** Make the adjustment with a reason code and supporting notes, and ensure the change syncs to the state system.\n\n## Reducing Discrepancies\n\n- Record movements and waste in real time, not at the end of the day.\n- Use calibrated scales and consistent units.\n- Keep one batch per workstation to avoid commingling.\n\n## Key Takeaways\n\n- Physical counts must match system counts; variances must be explained.\n- Reconcile on a regular schedule, not just before audits.\n- Every adjustment needs a reason and documentation.\n\n*Note: required reconciliation frequency and acceptable variance differ by state.*",
+      "tags": ["inventory", "reconciliation", "compliance", "dutchie"]
+    },
+    {
+      "title": "Recording Plant Movements & Phase Changes",
+      "category_slug": "dutchie",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 12,
+      "summary": "How to correctly log clones, vegetative/flowering phase changes, room transfers, and harvests so tracking stays accurate.",
+      "body_markdown": "# Recording Plant Movements & Phase Changes\n\nPlants move constantly - rooms change, phases advance, and lots get harvested. Each of these is a tracked event that must be recorded promptly and accurately.\n\n## Common Tracked Events\n\n- **Creation:** new clones or seedlings entered as an immature batch.\n- **Phase change:** moving from immature to vegetative, and vegetative to flowering.\n- **Location/room change:** transferring plants between rooms or tables.\n- **Harvest:** converting plants into a harvest lot and recording wet weight.\n- **Destruction:** culling and recording waste.\n\n## Procedure\n\n1. **Confirm the tags.** Match the plants to their tags before recording anything.\n2. **Select the correct action** in the platform (move, change phase, harvest, etc.).\n3. **Enter accurate details:** quantity, destination room, date/time, and weights where required.\n4. **Record promptly.** Many events have reporting deadlines; record the same day at minimum.\n5. **Verify the sync.** Confirm the event appears as expected and reconciles with the state system.\n\n## Common Errors\n\n- Recording a move after plants have already physically moved (location mismatch).\n- Selecting the wrong batch or room from a dropdown.\n- Forgetting to record a phase change, which can throw off plant counts and limits.\n\n## Key Takeaways\n\n- Every physical movement of a plant is a recordable event.\n- Record events promptly and verify they synced correctly.\n- Double-check batch and room selections to avoid mismatches.",
+      "tags": ["plant-movement", "phase-change", "tracking", "dutchie"]
+    },
+    {
+      "title": "Preparing for and Handling a State Inspection",
+      "category_slug": "audit-compliance",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 18,
+      "summary": "How to conduct yourself during an announced or surprise regulatory inspection, what inspectors typically review, and who to involve.",
+      "body_markdown": "# Preparing for and Handling a State Inspection\n\nRegulatory inspections can be scheduled or unannounced. Calm, professional, and well-documented operations make inspections routine rather than stressful.\n\n## Before the Inspector Arrives\n\n- Keep the facility audit-ready every day: clean rooms, accurate logs, tagged plants, and reconciled inventory.\n- Know where key documents live: licenses, SOPs, training records, waste logs, pesticide logs, and visitor logs.\n- Make sure staff know the chain of command for inspections.\n\n## When an Inspector Arrives\n\n1. **Verify identity.** Politely confirm the inspector's credentials and agency.\n2. **Notify management immediately.** A designated compliance contact should accompany the inspector.\n3. **Be cooperative and honest.** Answer questions truthfully and within your role. If you don't know, say so and refer to the compliance contact.\n4. **Don't guess or speculate.** Provide facts and records, not assumptions.\n5. **Accompany, observe, and take notes.** Record what areas were reviewed and what was requested.\n\n## What Inspectors Commonly Review\n\n- Plant tagging and counts versus the tracking system\n- Inventory reconciliation and waste/destruction logs\n- Pesticide application records\n- Security (cameras, access control) and visitor logs\n- Label and packaging compliance\n- SOPs and employee training records\n\n## After the Inspection\n\n- Document findings and any corrective actions requested.\n- Address deficiencies promptly and keep proof of correction.\n\n## Key Takeaways\n\n- Daily audit-readiness makes inspections uneventful.\n- Verify credentials, notify the compliance contact, and stay cooperative and factual.\n- Document the inspection and follow through on corrective actions.\n\n*Note: inspector authority and notice requirements vary by state.*",
+      "tags": ["inspection", "audit", "compliance", "recordkeeping"]
+    },
+    {
+      "title": "Recordkeeping Requirements & Document Retention",
+      "category_slug": "audit-compliance",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 15,
+      "summary": "The categories of records cannabis cultivators must keep, why they matter, and good habits for retention and organization.",
+      "body_markdown": "# Recordkeeping Requirements & Document Retention\n\nIn a regulated market, if it isn't documented, it didn't happen. Strong recordkeeping is the difference between a clean audit and a violation.\n\n## Core Record Categories\n\n- **Cultivation records:** propagation, feeding, IPM/pesticide applications, harvest weights.\n- **Inventory records:** counts, reconciliations, adjustments, and transfers.\n- **Waste/destruction logs:** weights, methods, witnesses, and disposition.\n- **Personnel records:** training, certifications, and access permissions.\n- **Security records:** camera retention, access logs, and visitor logs.\n- **Compliance documents:** licenses, SOPs, and SDS files.\n\n## Good Habits\n\n1. **Record in real time.** Backfilled logs invite errors and look suspicious in an audit.\n2. **Be specific.** Include date, time, employee, weights, and reason codes.\n3. **Keep it legible and organized.** Use consistent formats and clear file structures.\n4. **Back up digital records** and protect access.\n5. **Retain for the required period.** Many states require records be kept for multiple years; confirm your local requirement.\n\n## Why It Matters\n\nRecords are how you prove inventory reconciles, pesticides were applied legally, waste was destroyed properly, and staff were trained. Missing or sloppy records are among the most common audit findings.\n\n## Key Takeaways\n\n- Document everything in real time, with specifics.\n- Organize records so any document can be produced quickly.\n- Retain records for the full required period (varies by state).\n\n*Note: retention periods and required record types differ by jurisdiction.*",
+      "tags": ["recordkeeping", "retention", "audit", "compliance"]
+    },
+    {
+      "title": "Chain of Custody & Label Compliance",
+      "category_slug": "audit-compliance",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 14,
+      "summary": "Maintaining an unbroken chain of custody and ensuring labels carry the required, accurate information at every stage.",
+      "body_markdown": "# Chain of Custody & Label Compliance\n\nChain of custody and accurate labeling together prove that product is exactly what the records say, handled only by authorized people, every step of the way.\n\n## Chain of Custody\n\nChain of custody is the documented trail of who handled a product, when, and what happened to it. An unbroken chain is essential during transfers, testing, and audits.\n\n### Best Practices\n\n- Record every transfer of custody with date, time, and the people involved.\n- Use tags and manifests so product is always identifiable.\n- Limit handling to authorized, trained staff.\n- Never leave regulated product unattended outside a secured area.\n\n## Label Compliance\n\nLabels carry the information regulators and consumers rely on. Requirements vary by state, but labels commonly must include:\n\n- Product identity and net weight/quantity\n- Batch/lot or package identifier\n- Cannabinoid content and test results\n- Required warning statements and symbols\n- Licensee identifiers\n\n### Best Practices\n\n- Verify label data against the batch record before applying.\n- Confirm test results on the label match the certificate of analysis.\n- Reject illegible, damaged, or incorrect labels.\n\n## Key Takeaways\n\n- Chain of custody is a documented, unbroken trail of authorized handling.\n- Labels must be accurate, complete, and match the underlying records.\n- Verify, don't assume - check label data against the batch and COA.\n\n*Note: specific label fields, warning language, and symbols are set by each state.*",
+      "tags": ["chain-of-custody", "labeling", "coa", "compliance"]
+    },
+    {
+      "title": "Common Compliance Violations & How to Avoid Them",
+      "category_slug": "audit-compliance",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 13,
+      "summary": "A practical rundown of the violations cultivators most often incur and the everyday habits that prevent them.",
+      "body_markdown": "# Common Compliance Violations & How to Avoid Them\n\nMost violations come from preventable, everyday lapses rather than intentional wrongdoing. Knowing the usual culprits helps everyone stay ahead of them.\n\n## Frequent Violation Areas\n\n1. **Inventory discrepancies.** Physical counts that don't match the tracking system. *Prevent it:* record movements and waste in real time and reconcile regularly.\n2. **Tagging problems.** Untagged plants, missing tags, or untracked tags. *Prevent it:* tag in the system first, attach securely, replace damaged tags promptly.\n3. **Waste documentation gaps.** Waste not rendered unusable or not logged. *Prevent it:* follow the waste SOP and record every disposal.\n4. **Pesticide misuse.** Off-label or unapproved products, or missing application logs. *Prevent it:* use only approved products per label and log every application.\n5. **Security and visitor lapses.** Propped doors, unlogged visitors, or camera gaps. *Prevent it:* keep access controlled and visitor logs current.\n6. **Label errors.** Inaccurate or incomplete labels. *Prevent it:* verify against the batch record and COA before applying.\n\n## The Common Thread\n\nNearly every violation traces back to either incomplete documentation or delayed data entry. Real-time, accurate recordkeeping is the single best defense.\n\n## Key Takeaways\n\n- The most common violations are inventory, tagging, waste, pesticide, security, and labeling issues.\n- Real-time documentation prevents the majority of them.\n- When unsure, stop and ask a supervisor rather than guessing.\n\n*Note: specific violations and penalties vary by state regulatory framework.*",
+      "tags": ["violations", "compliance", "best-practices", "audit"]
+    },
+    {
+      "title": "Visitor Management & Facility Access Control",
+      "category_slug": "audit-compliance",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 11,
+      "summary": "How to log visitors, control access to limited-access areas, and keep security records that satisfy regulators.",
+      "body_markdown": "# Visitor Management & Facility Access Control\n\nLicensed facilities are limited-access environments. Controlling who enters - and documenting it - is both a security and a compliance requirement.\n\n## Access Principles\n\n- Only authorized, badged employees enter limited-access areas.\n- Visitors must be logged, badged, and escorted at all times.\n- Doors to secured areas stay closed and locked; never prop them open.\n\n## Visitor Log Procedure\n\n1. **Verify identity** and the reason for the visit.\n2. **Record the visit:** name, company, purpose, escort, and time in/out.\n3. **Issue a visitor badge** that clearly distinguishes visitors from staff.\n4. **Assign an escort.** Visitors are never left alone in regulated areas.\n5. **Sign out and collect the badge** when the visit ends.\n\n## Security Records\n\n- Maintain access logs and ensure camera coverage of required areas.\n- Confirm camera retention meets your state's minimum.\n- Report and document any security incidents promptly.\n\n## Key Takeaways\n\n- Limited-access areas are for authorized, badged staff only.\n- Every visitor is verified, logged, badged, and escorted.\n- Keep access and camera records complete and within retention rules.\n\n*Note: visitor rules, badge requirements, and camera retention periods vary by state.*",
+      "tags": ["visitor-log", "access-control", "security", "compliance"]
+    },
+    {
+      "title": "Mastering VPD: Temperature & Humidity Control",
+      "category_slug": "cultivation",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 16,
+      "summary": "What vapor pressure deficit (VPD) is, why it matters more than temperature or humidity alone, and how to dial it in by growth stage.",
+      "body_markdown": "# Mastering VPD: Temperature & Humidity Control\n\nVapor pressure deficit (VPD) describes the drying power of the air around the plant. It combines temperature and humidity into a single value that predicts how fast plants transpire - making it a better target than temperature or humidity alone.\n\n## Why VPD Matters\n\nTranspiration drives nutrient uptake and cooling. If VPD is too low (humid), plants barely transpire, slowing growth and inviting mold. If VPD is too high (dry/hot), plants close their stomata to conserve water, stalling growth and stressing the crop.\n\n## General VPD Targets by Stage\n\n- **Clones/seedlings:** low VPD, roughly 0.4-0.8 kPa (high humidity, gentle transpiration).\n- **Vegetative:** moderate VPD, roughly 0.8-1.2 kPa.\n- **Flowering:** higher VPD, roughly 1.2-1.6 kPa (drier air to limit bud mold).\n\nThese are starting points; the ideal range depends on cultivar and your facility.\n\n## How to Manage It\n\n1. **Measure accurately.** Use calibrated temp/RH sensors at canopy height.\n2. **Account for leaf temperature.** Leaf surface is often a few degrees cooler than air; precise growers adjust for this.\n3. **Adjust climate equipment** - HVAC, dehumidifiers, humidifiers, and airflow - to hold the target range.\n4. **Avoid swings.** Stable conditions matter more than chasing a perfect single number.\n\n## Key Takeaways\n\n- VPD blends temperature and humidity into one actionable target.\n- Lower VPD for young plants; raise it through veg into flower.\n- Stable, canopy-level conditions beat reacting to fluctuations.",
+      "tags": ["vpd", "environment", "humidity", "temperature", "cultivation"]
+    },
+    {
+      "title": "Lighting Fundamentals: PPFD, DLI & Photoperiod",
+      "category_slug": "cultivation",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 15,
+      "summary": "Core lighting concepts - PPFD, DLI, and photoperiod - and how to apply them across vegetative and flowering stages.",
+      "body_markdown": "# Lighting Fundamentals: PPFD, DLI & Photoperiod\n\nLight is the engine of photosynthesis. Understanding a few key metrics helps you light the crop for healthy growth without wasting energy or burning plants.\n\n## Key Terms\n\n- **PPFD (Photosynthetic Photon Flux Density):** the amount of usable light hitting the canopy, measured in micromoles per square meter per second.\n- **DLI (Daily Light Integral):** the total light delivered over a full day - PPFD combined with hours of light.\n- **Photoperiod:** the length of the light cycle, which signals the plant to stay vegetative or begin flowering.\n\n## Applying It by Stage\n\n- **Clones/seedlings:** low intensity to avoid stress.\n- **Vegetative:** moderate intensity on a long photoperiod (commonly 18 hours light / 6 dark) to drive structural growth.\n- **Flowering:** higher intensity on a 12/12 photoperiod to trigger and fuel flower development.\n\nKeep increases gradual; plants acclimate to light and can bleach if intensity jumps too fast.\n\n## Practical Tips\n\n1. Measure PPFD at canopy level, not at the fixture.\n2. Maintain consistent light cycles - inconsistent dark periods can stress flowering plants and cause issues like hermaphroditism.\n3. Keep fixtures clean and at the manufacturer's recommended height.\n4. Watch for light burn (bleached or yellowing top colas) and adjust intensity or height.\n\n## Key Takeaways\n\n- PPFD is intensity at the canopy; DLI is the daily total.\n- Photoperiod controls the veg-to-flower transition; keep dark periods uninterrupted.\n- Increase intensity gradually and measure at canopy height.",
+      "tags": ["lighting", "ppfd", "dli", "photoperiod", "cultivation"]
+    },
+    {
+      "title": "Drying & Curing for Quality",
+      "category_slug": "cultivation",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 14,
+      "summary": "How controlled drying and curing preserve potency, aroma, and smoothness, and how to avoid mold and harshness.",
+      "body_markdown": "# Drying & Curing for Quality\n\nDrying and curing are where good flower becomes great - or where a great harvest gets ruined. Patience and environmental control are everything.\n\n## Drying\n\nThe goal is to remove most moisture slowly and evenly while preserving terpenes and cannabinoids.\n\n- **Environment:** a common starting point is around 60F and 60% relative humidity in a dark room with gentle, indirect airflow.\n- **Time:** typically 7-14 days. Stems should snap rather than bend when drying is complete.\n- **Too fast** (hot/dry) traps chlorophyll and creates a harsh, hay-like smoke. **Too slow** (cool/humid) invites mold.\n\n## Curing\n\nCuring continues to equalize moisture and break down chlorophyll, improving flavor and smoothness.\n\n1. Place dried flower in sealed containers filled to roughly 75%.\n2. \"Burp\" containers - open them periodically (more often early on) to release moisture and exchange air.\n3. Target around 58-62% relative humidity inside the container; hygrometers or two-way humidity packs help.\n4. Cure for at least 2-4 weeks; many growers go longer for premium results.\n\n## Watching for Problems\n\n- Ammonia smell on opening means too much moisture - leave containers open longer.\n- Any visible mold means the affected material must be removed and logged as waste.\n\n## Key Takeaways\n\n- Dry slowly in a cool, dark, gently ventilated space.\n- Cure in sealed containers with regular burping to refine flavor and smoothness.\n- Monitor humidity and smell; act immediately on signs of mold.",
+      "tags": ["drying", "curing", "quality", "terpenes", "cultivation"]
+    },
+    {
+      "title": "Responsible Genetics & Mother Plant Handling",
+      "category_slug": "cultivation",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 13,
+      "summary": "Keeping cultivars true-to-type by maintaining healthy mother plants, clean records, and disciplined selection.",
+      "body_markdown": "# Responsible Genetics & Mother Plant Handling\n\nA cultivar is only as good as the mothers it comes from. Disciplined genetics handling keeps your strains consistent, healthy, and accurately labeled.\n\n## Mother Plant Health\n\n- Keep mothers in a dedicated, clean vegetative space.\n- Maintain steady environment and feeding to keep growth vigorous.\n- Scout mothers especially closely - a pest or virus in a mother spreads to every clone taken from it.\n\n## Accurate Identification\n\n- Label every mother with its verified strain name and source.\n- Keep records of where each genetic came from and when.\n- Never relabel or guess a strain name; mislabeling misleads customers and can be a compliance issue.\n\n## Avoiding Genetic Decline\n\n- Rotate and refresh mothers over time; very old mothers can lose vigor.\n- Take clones only from healthy, mature growth.\n- Quarantine and test new genetics before introducing them to the main facility.\n\n## Preventing Contamination\n\n- Sanitize tools between plants when taking cuttings.\n- Keep new or unverified genetics separated until cleared.\n- Watch for hop latent viroid and similar issues that quietly reduce yield and quality; test if decline is suspected.\n\n## Key Takeaways\n\n- Healthy, well-monitored mothers are the source of every good clone.\n- Label and document genetics accurately - never guess a strain name.\n- Quarantine new genetics and refresh mothers to avoid decline.",
+      "tags": ["genetics", "mother-plants", "cultivars", "cultivation"]
+    },
+    {
+      "title": "Personal Protective Equipment (PPE) Essentials",
+      "category_slug": "safety",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 12,
+      "summary": "When and how to use gloves, eye protection, respirators, and other PPE for common cultivation tasks.",
+      "body_markdown": "# Personal Protective Equipment (PPE) Essentials\n\nPPE is the last line of defense between you and a hazard. Knowing what to wear, and when, protects you and keeps the product clean.\n\n## Common PPE by Task\n\n- **General handling/trimming:** gloves and, where appropriate, hairnets and aprons (also protects the product).\n- **Nutrient/chemical mixing:** chemical-resistant gloves and eye protection.\n- **Pesticide application:** the exact PPE listed on the product label - often gloves, eye protection, coveralls, and a respirator.\n- **Dusty tasks or mold exposure:** appropriate respiratory protection.\n\n## Using PPE Correctly\n\n1. **Inspect before use.** Don't use torn gloves, cracked goggles, or expired respirator cartridges.\n2. **Fit matters.** Respirators only work when properly fitted and sealed; eye protection should fully cover.\n3. **Don and doff properly.** Remove contaminated PPE without touching skin, and wash hands afterward.\n4. **Follow the label.** For any pesticide, the label PPE is the legal minimum.\n5. **Store clean.** Keep reusable PPE clean and in good condition.\n\n## Key Takeaways\n\n- Match PPE to the task; pesticide labels set the legal minimum.\n- Inspect PPE before every use and ensure proper fit.\n- Remove PPE carefully and wash hands to avoid self-contamination.\n\n*Note: pesticide PPE requirements are set by the product label and applicable worker-protection rules.*",
+      "tags": ["ppe", "safety", "protective-equipment"]
+    },
+    {
+      "title": "Chemical Handling & Safety Data Sheets (SDS)",
+      "category_slug": "safety",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 14,
+      "summary": "How to read an SDS, store chemicals safely, and avoid dangerous mixing or exposure in the grow.",
+      "body_markdown": "# Chemical Handling & Safety Data Sheets (SDS)\n\nCultivation uses nutrients, pH adjusters, sanitizers, and pesticides - all chemicals that demand respect. The SDS is your guide to handling each one safely.\n\n## What Is an SDS?\n\nA Safety Data Sheet is a standardized document for every hazardous chemical. It uses a consistent 16-section format covering hazards, handling, storage, first aid, and spill response. An SDS must be readily accessible for every chemical on site.\n\n## Key SDS Sections to Know\n\n- **Hazards identification** - what the chemical can do to you.\n- **First-aid measures** - what to do on exposure.\n- **Handling and storage** - how to use and store it safely.\n- **Accidental release** - how to clean up spills.\n- **PPE/exposure controls** - what protection to wear.\n\n## Safe Handling Practices\n\n1. **Read the label and SDS before use.**\n2. **Never mix chemicals** unless explicitly directed - some combinations (e.g., bleach + ammonia) create toxic gases.\n3. **Label all containers.** Never store chemicals in unmarked or food containers.\n4. **Store properly.** Keep incompatible chemicals separated, lids closed, and corrosives in suitable containment.\n5. **Know spill response** and where the spill kit, eyewash, and first-aid supplies are located.\n\n## Key Takeaways\n\n- Every hazardous chemical needs an accessible SDS.\n- Read the SDS first; never mix chemicals without direction.\n- Label, store, and separate chemicals correctly, and know spill response.\n\n*Note: hazard communication and SDS access requirements are governed by applicable workplace safety regulations.*",
+      "tags": ["chemicals", "sds", "hazcom", "safety"]
+    },
+    {
+      "title": "CO2 & Electrical Safety in Grow Rooms",
+      "category_slug": "safety",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 13,
+      "summary": "Recognizing CO2 hazards and following safe electrical practices around high-power lighting and water.",
+      "body_markdown": "# CO2 & Electrical Safety in Grow Rooms\n\nGrow rooms combine enriched CO2, high-power electrical loads, and water - a mix that requires real safety discipline.\n\n## CO2 Safety\n\nCO2 is often added to boost growth, but elevated levels are dangerous and CO2 is colorless and odorless.\n\n- **Know the risk.** High CO2 causes headaches, dizziness, and at high levels, unconsciousness or death.\n- **Use monitors and alarms.** CO2 sensors with alarms should be installed in enriched rooms.\n- **Ventilate before entering** a room that has been running high CO2, and never enter a room with an active CO2 alarm.\n- **Secure tanks.** Chain or strap compressed-gas cylinders upright and protect valves.\n\n## Electrical Safety\n\nHigh-intensity lighting and pumps draw significant power near water.\n\n1. **Keep water and electricity separated.** Route cords away from spills and use drip loops.\n2. **Use GFCI protection** in wet areas.\n3. **Don't overload circuits.** Lighting loads should be on appropriately rated, dedicated circuits.\n4. **Inspect cords and connections** for damage; remove damaged equipment from service.\n5. **Leave electrical work to qualified personnel.** Lock out/tag out equipment before servicing.\n\n## Key Takeaways\n\n- CO2 is invisible and dangerous; rely on monitors/alarms and ventilate before entry.\n- Secure compressed-gas cylinders upright.\n- Keep water away from power, use GFCIs, avoid overloaded circuits, and leave wiring to professionals.\n\n*Note: specific exposure limits and electrical codes are set by applicable safety and building regulations.*",
+      "tags": ["co2", "electrical", "safety", "grow-room"]
+    },
+    {
+      "title": "Emergency Procedures & Incident Response",
+      "category_slug": "safety",
+      "type": "article",
+      "url": null,
+      "estimated_minutes": 13,
+      "summary": "How to respond to fires, medical emergencies, chemical spills, and other incidents, and how to document them.",
+      "body_markdown": "# Emergency Procedures & Incident Response\n\nEmergencies are rare but high-stakes. Knowing the plan in advance lets you act quickly and calmly when seconds matter.\n\n## General Principles\n\n- **People first.** Personal safety always comes before product or property.\n- **Know your facility plan.** Learn evacuation routes, assembly points, and the location of extinguishers, eyewash stations, first-aid kits, and shut-offs.\n- **Call for help.** Know when and how to contact emergency services and management.\n\n## Specific Scenarios\n\n### Fire\nActivate the alarm, evacuate via the nearest safe exit, and only use an extinguisher on a small fire if trained and safe to do so. Account for everyone at the assembly point.\n\n### Medical Emergency\nCall emergency services, provide first aid only within your training, and stay with the person until help arrives.\n\n### Chemical Spill\nClear the area, refer to the SDS, use the spill kit only if trained, and use eyewash/shower for exposure. Report all spills.\n\n### CO2 Alarm\nDo not enter; evacuate the area, ventilate, and notify management before re-entry.\n\n## Documentation\n\n- Report every incident and near-miss to management promptly.\n- Complete an incident report with date, time, people involved, and what happened.\n- Support any required regulatory notifications.\n\n## Key Takeaways\n\n- People come before product - evacuate and call for help when in doubt.\n- Know your routes, shut-offs, and safety stations before an emergency.\n- Document every incident and near-miss.\n\n*Note: certain incidents may require notifying regulators; follow your facility's reporting procedures.*",
+      "tags": ["emergency", "incident-response", "safety", "evacuation"]
+    }
+  ]
+}

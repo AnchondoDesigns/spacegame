@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+  Rare & Exotic — Training & Compliance Platform
+  Design tokens live here. To re-skin to match brand exactly, change the
+  hex values in :root (and .dark) below — components reference semantic
+  tokens only, so a palette swap is a one-file change.
+*/
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-gold: var(--gold);
+  --color-gold-foreground: var(--gold-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-fraunces), Georgia, "Times New Roman", serif;
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.25rem;
+}
+
+:root {
+  /* Light theme — warm cream + deep botanical emerald + exotic gold */
+  --background: #f6f4ec;
+  --foreground: #16231a;
+
+  --card: #fffdf7;
+  --card-foreground: #16231a;
+
+  --popover: #fffdf7;
+  --popover-foreground: #16231a;
+
+  --primary: #1f6f47;          /* emerald */
+  --primary-foreground: #f6f4ec;
+
+  --secondary: #e7e3d4;
+  --secondary-foreground: #2a3b2e;
+
+  --muted: #ece9dd;
+  --muted-foreground: #5c6a5d;
+
+  --accent: #14402b;           /* deep forest */
+  --accent-foreground: #f6f4ec;
+
+  --gold: #c2992f;             /* exotic gold */
+  --gold-foreground: #1a1505;
+
+  --destructive: #b3261e;
+  --destructive-foreground: #ffffff;
+
+  --success: #1f7a4d;
+  --success-foreground: #ffffff;
+
+  --warning: #b8860b;
+  --warning-foreground: #ffffff;
+
+  --border: #ddd8c6;
+  --input: #ddd8c6;
+  --ring: #1f6f47;
+}
+
+.dark {
+  /* Dark theme — near-black botanical */
+  --background: #0c1611;
+  --foreground: #ecefe7;
+
+  --card: #122019;
+  --card-foreground: #ecefe7;
+
+  --popover: #122019;
+  --popover-foreground: #ecefe7;
+
+  --primary: #3fae73;
+  --primary-foreground: #07120c;
+
+  --secondary: #1c2c23;
+  --secondary-foreground: #d9e2d6;
+
+  --muted: #1a271f;
+  --muted-foreground: #9aab9c;
+
+  --accent: #d6b65a;
+  --accent-foreground: #0c1611;
+
+  --gold: #d6b65a;
+  --gold-foreground: #0c1611;
+
+  --destructive: #e5645c;
+  --destructive-foreground: #1a0605;
+
+  --success: #4fc486;
+  --success-foreground: #07120c;
+
+  --warning: #e0b341;
+  --warning-foreground: #1a1505;
+
+  --border: #243429;
+  --input: #243429;
+  --ring: #3fae73;
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4, h5 {
+    font-family: var(--font-display);
+    letter-spacing: -0.01em;
+  }
+}
+
+/* Subtle botanical dot texture for auth + hero surfaces */
+.bg-grain {
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    color-mix(in oklab, var(--foreground) 8%, transparent) 1px,
+    transparent 0
+  );
+  background-size: 22px 22px;
+}
+
+/* Lightweight typographic styles for rendered training articles */
+.prose-training { line-height: 1.7; }
+.prose-training h1,
+.prose-training h2,
+.prose-training h3 {
+  font-family: var(--font-display);
+  margin-top: 1.4em;
+  margin-bottom: 0.5em;
+  font-weight: 600;
+}
+.prose-training h2 { font-size: 1.4rem; }
+.prose-training h3 { font-size: 1.15rem; }
+.prose-training p { margin-bottom: 1em; }
+.prose-training ul,
+.prose-training ol { margin: 0.75em 0 1em 1.25em; }
+.prose-training ul { list-style: disc; }
+.prose-training ol { list-style: decimal; }
+.prose-training li { margin-bottom: 0.35em; }
+.prose-training strong { font-weight: 600; }
+.prose-training a { color: var(--primary); text-decoration: underline; }
