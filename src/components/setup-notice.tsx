@@ -1,5 +1,6 @@
-import { Leaf, Terminal } from "lucide-react";
+import { Terminal } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
+import { LogoMark } from "@/components/logo-mark";
 
 /** Shown when Supabase env vars aren't configured yet, instead of crashing. */
 export function SetupNotice() {
@@ -7,9 +8,7 @@ export function SetupNotice() {
     <div className="bg-grain flex min-h-screen items-center justify-center p-6">
       <Card className="max-w-xl">
         <CardContent className="space-y-4 p-8">
-          <div className="grid h-12 w-12 place-items-center rounded-xl bg-primary text-primary-foreground">
-            <Leaf className="h-6 w-6" />
-          </div>
+          <LogoMark className="h-12 w-12 rounded-xl" />
           <h1 className="text-2xl font-semibold">Finish your setup</h1>
           <p className="text-muted-foreground">
             The platform isn&apos;t connected to Supabase yet. Add your project

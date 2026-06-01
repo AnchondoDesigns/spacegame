@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Leaf } from "lucide-react";
+import { LogoMark } from "@/components/logo-mark";
 import { cn } from "@/lib/utils";
 
 /**
@@ -23,9 +23,7 @@ export function Brand({
       onClick={onClick}
       className={cn("flex items-center gap-2.5 group", className)}
     >
-      <span className="grid h-9 w-9 place-items-center rounded-lg bg-primary text-primary-foreground shadow-sm ring-1 ring-gold/30">
-        <Leaf className="h-5 w-5" />
-      </span>
+      <LogoMark className="h-9 w-9 shrink-0 rounded-lg shadow-sm" />
       {!compact && (
         <span className="leading-tight">
           <span className="block font-display text-base font-semibold tracking-tight text-foreground">
